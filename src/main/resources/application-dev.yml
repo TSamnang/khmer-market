@@ -1,0 +1,12 @@
+spring:
+  config:
+    activate:
+      on-profile: dev
+  jpa:
+    show-sql: false
+  thymeleaf:
+    cache: false
+
+market:
+  payment:
+    simulation-enabled: true
